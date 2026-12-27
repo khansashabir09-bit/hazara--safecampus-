@@ -1,0 +1,6 @@
+{
+  "name": "Hazara SafeCampus",
+  "description": "Campus safety, emergency SOS, earthquake and flood alerts, evacuation routes, bilingual Urdu/English assistant, lost & found, and first aid guide for Hazara University Mansehra.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}

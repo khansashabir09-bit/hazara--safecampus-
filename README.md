@@ -1,11 +1,26 @@
-<div align="center">
+# Hazara SafeCampus
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Static React + Vite campus safety and emergency web app for Hazara University Mansehra. Ready for zero-config deployment on Vercel with no backend or environment variables required.
 
-  <h1>Built with AI Studio</h2>
+## Deploy to Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Push this repository to GitHub.
+2. Open [vercel.com/new](https://vercel.com/new) and import the repository.
+3. Vercel will automatically detect **Vite** using `vercel.json`:
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+4. Click **Deploy** (no environment variables needed).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
